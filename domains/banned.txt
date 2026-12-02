@@ -20,6 +20,7 @@
 4pda.ws
 4pna.com
 5sim.net
+64.media.tumblr.com
 6pm.com
 7dniv.rv.ua
 7tv.app
@@ -158,9 +159,11 @@ ahrefs.com
 ai-chat.bsg.brave.com
 ai.com
 ai.google.dev
+ai.meta.com
 ai.studio
 aicode.googleapis.com
 aida.googleapis.com
+aidemos.meta.com
 aimlab.gg
 aimlabs.com
 aimlabspages.kinsta.cloud
@@ -3491,6 +3494,7 @@ via0.com
 viber.co
 viber.com
 viber.me
+vibes.ai
 vice.com
 video.twimg.com
 video.twimg.com.cdn.cloudflare.net
