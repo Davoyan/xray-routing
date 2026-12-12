@@ -161,6 +161,8 @@ ai.com
 ai.google.dev
 ai.meta.com
 ai.studio
+aicode.clients.google.com
+aicode.clients6.google.com
 aicode.googleapis.com
 aida.googleapis.com
 aidemos.meta.com
@@ -178,7 +180,9 @@ akasha.world
 akc.org
 alberta.ca
 alienwarearena.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 all3dp.com
 allegro.pl
@@ -232,7 +236,9 @@ anthropic.team
 antigravity-pa.googleapis.com
 antigravity-unleash.goog
 antigravity.google
+antigravity.google.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 antizapret.prostovpn.org
 antspace.dev
 any.do
@@ -2801,6 +2807,7 @@ quora.com
 quora.com.cdn.cloudflare.net
 qwant.com
 qwen.ai
+qwen.com
 qwenlm.ai
 r4.err.ee
 rabbit-hole-1.gitbook.io
@@ -3554,6 +3561,7 @@ we.tl
 weather.com
 web-instagram.net
 web-platform.io
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 webex.com
 weblance.com.ua
