@@ -1349,6 +1349,7 @@ futureofbusinesssurvey.org
 fw-download.ubnt.com
 fw-update.ubnt.com
 fxnetworks.com
+g.ai
 g2a.com
 g711.org
 gacebook.com
@@ -3467,6 +3468,7 @@ ukrtelcdn.net
 ultimaker.com
 ultraedit.com
 underver.se
+undetectable.ai
 undress.cc
 unfiltered.adguard-dns.com
 unian.net
@@ -3815,6 +3817,7 @@ yourdictionary.com
 youtrack.cloud
 youtu.be
 youtube
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube-ui.l.google.com
 youtube.ae
