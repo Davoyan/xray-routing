@@ -384,6 +384,7 @@ bluehost.com
 bluesky-soft.com
 blur.io
 bng.gg
+bolt.new
 bookstagram.com
 booktracker.org
 boombeach.com
@@ -2054,6 +2055,9 @@ lostfilm.tw
 lostfilm.uno
 lostfilm.win
 lostfilmtv2.site
+lovable.app
+lovable.dev
+lovableproject.com
 lovart.ai
 lowes.com
 lpsnmedia.net
@@ -3202,6 +3206,8 @@ suggestqueries.google.com
 summerana.com
 sun.com
 sundanceignite2016.com
+suno.ai
+suno.com
 supercell.com
 supercell.helpshift.com
 supercell.net
@@ -3489,6 +3495,8 @@ usatoday.com
 usercontent.dev
 usher.ttvnw.net
 v.vrv.co
+v0.app
+v0.dev
 v16-tiktokcdn-com.akamaized.net
 v2fly.org
 v2ray.com
