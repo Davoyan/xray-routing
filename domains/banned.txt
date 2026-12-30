@@ -119,7 +119,11 @@ adobetechcomm.com
 adobetechcommcallback.com
 adobetechcommdemo.com
 adobexdplatform.com
+ads-api.tiktok.com
+ads-api.twitter.com
+ads-sg.tiktok.com
 ads-twitter.com
+ads.tiktok.com
 ads.youtube.com
 adstudio-assets.scdn.co
 adultmult.tv
@@ -192,6 +196,7 @@ amnezia.org
 amplitude.com
 amx.com
 analog.com
+analytics-sg.tiktok.com
 analytics.facebook.com
 analytics.tiktok.com
 andrevi.ch
@@ -1404,6 +1409,7 @@ golosameriki.com
 gonift.com
 gonitro.com
 goodreads.com
+google.ai
 googlecensorship.org
 googleplay.com
 googleplaycensorship.com
